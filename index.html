@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رويال سبايس | مطعم المشويات والمأكولات الملكية</title>
+    <link rel="stylesheet" href="./output.css">
+    <!-- Arabic Google Font (Cairo) -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- <script src="https://tailwindcss.com"></script> -->
+    <style>
+        body { font-family: 'Cairo', sans-serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3 flex flex-col sm:flex-row justify-between items-center gap-3">
+            
+            <!-- Brand Logo & Mobile Button -->
+            <div class="w-full sm:w-auto flex justify-between items-center">
+                <a href="#home" class="text-2xl font-extrabold text-amber-600 tracking-wide">
+                    رويال<span class="text-stone-900">سبايس</span>
+                </a>
+                <a href="#contact" class="sm:hidden bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold px-4 py-2 rounded-lg transition">
+                    احجز الآن
+                </a>
+            </div>
+
+            <!-- Links Bar (Mobile Horizontal Scroll + Desktop) -->
+            <nav class="w-full sm:w-auto flex items-center gap-6 overflow-x-auto whitespace-nowrap pb-1 sm:pb-0 font-semibold text-sm sm:text-base text-stone-600">
+                <a href="#home" class="hover:text-amber-600 transition">الرئيسية</a>
+                <a href="#about" class="hover:text-amber-600 transition">من نحن</a>
+                <a href="#menu" class="hover:text-amber-600 transition">قائمة الطعام</a>
+                <a href="#reviews" class="hover:text-amber-600 transition">آراء العملاء</a>
+                <a href="#contact" class="hover:text-amber-600 transition">حجز طاولة</a>
+            </nav>
+
+            <!-- Tablet & Laptop Reserve Button -->
+            <a href="#contact" class="hidden sm:inline-block bg-amber-600 hover:bg-amber-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition">
+                احجز طاولتك
+            </a>
+
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="w-full py-12 md:py-20 px-4 sm:px-8 bg-stone-900 text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+                <div class="w-full lg:w-1/2 space-y-6 text-center lg:text-right">
+                    <span class="inline-block bg-amber-600/20 text-amber-400 border border-amber-500/30 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+                        بهارات طبيعية 100% ومشويات طازجة
+                    </span>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight">
+                        تذوق المذاق الملكي الأصيل في <span class="text-amber-500">مدينتك</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base lg:text-lg max-w-2xl text-stone-300 mx-auto lg:mx-0">
+                        مشويات طازجة على الفحم، كراهي بالسمن البلدي، وبرياني بالبخار الغني بالنكهات. استمتع بعشاء لا يُنسى مع عائلتك وأصدقائك.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white font-semibold px-8 py-3.5 rounded-lg transition text-center">
+                            استكشف القائمة
+                        </a>
+                        <a href="#contact" class="border border-stone-500 hover:border-amber-500 hover:text-amber-400 text-white font-semibold px-8 py-3.5 rounded-lg transition text-center">
+                            احجز طاولة
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-1/2">
+                    <img src="./images/image.png" 
+                         onerror="this.src='https://unsplash.com'"
+                         alt="طبق مشويات ملكي" 
+                         class="w-full h-72 sm:h-96 lg:h-[440px] object-cover rounded-2xl shadow-2xl border-4 border-stone-800">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="w-full py-12 md:py-20 px-4 sm:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col-reverse lg:flex-row items-center gap-8 lg:gap-12">
+                <div class="w-full lg:w-1/2">
+                    <img src="./images/interior.jpg" 
+                         onerror="this.src='https://unsplash.com'"
+                         alt="صالة الطعام العائلية" 
+                         class="w-full h-72 sm:h-96 object-cover rounded-2xl shadow-lg">
+                </div>
+                <div class="w-full lg:w-1/2 space-y-5 text-right">
+                    <span class="text-amber-600 font-bold text-sm">قصتنا</span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-stone-900">
+                        مذاق تقليدي وأجواء عائلية هادئة
+                    </h2>
+                    <p class="text-sm sm:text-base lg:text-lg max-w-2xl text-stone-600 leading-relaxed">
+                        يقوم أمهر الطهاة لدينا بتحضير كل طبق باستخدام أجود المكونات واللحوم الطازجة يومياً. نوفر صالات خاصة للعائلات وخدمة سريعة تليق بكم.
+                    </p>
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-stone-200">
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-amber-600">+60</h3>
+                            <p class="text-xs sm:text-sm text-stone-500">طبق مميز</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-amber-600">+20k</h3>
+                            <p class="text-xs sm:text-sm text-stone-500">عميل سعيد</p>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-bold text-amber-600">4.9★</h3>
+                            <p class="text-xs sm:text-sm text-stone-500">تقييم العملاء</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <!-- ================= MENU / CARDS SECTION ================= -->
+    <section id="menu" class="w-full py-12 md:py-20 px-4 sm:px-8 bg-stone-100">
+        <div class="max-w-7xl mx-auto">
+            
+            <!-- Section Heading -->
+            <div class="text-center mb-12 space-y-3">
+                <span class="text-amber-600 font-bold text-sm">أطباق الشيف الخاصة</span>
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-stone-900">
+                    أشهر الأطباق لدينا
+                </h2>
+                <p class="text-sm sm:text-base lg:text-lg max-w-2xl text-stone-600 mx-auto">
+                    أطباق طازجة تُحضّر يومياً بأجود التوابل الشرقية الأصيلة.
+                </p>
+            </div>
+
+            <!-- C. Cards Grid (4 Cards Ek Hi Row Mein) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="./images/karahi.jpg" 
+                         onerror="this.src='https://unsplash.com'"
+                         alt="كراهي دجاج ملكي" class="w-full h-48 object-cover">
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold text-stone-900">كراهي ملكي</h3>
+                                <span class="text-amber-600 font-bold">٤٥ ر.س</span>
+                            </div>
+                            <p class="text-sm text-stone-600">دجاج مطهو بالسمن البلدي مع الطماطم الطازجة والزنجبيل والفلفل الأخضر.</p>
+                        </div>
+                        <button onclick="orderItem('كراهي ملكي')" class="w-full py-2.5 bg-stone-900 hover:bg-amber-600 text-white text-sm font-semibold rounded-lg transition cursor-pointer">
+                            اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="./images/malai.jpg" 
+                         alt="ملاي بوتي مشوي" class="w-full h-48 object-cover">
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold text-stone-900">ملاي بوتي</h3>
+                                <span class="text-amber-600 font-bold">٣٥ ر.س</span>
+                            </div>
+                            <p class="text-sm text-stone-600">قطع دجاج طرية متبلة بالكريمة والتوابل الخفيفة ومشوية على الفحم.</p>
+                        </div>
+                        <button onclick="orderItem('ملاي بوتي')" class="w-full py-2.5 bg-stone-900 hover:bg-amber-600 text-white text-sm font-semibold rounded-lg transition cursor-pointer">
+                            اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="./images/biryani.png" 
+                         alt="برياني دم باللحم" class="w-full h-48 object-cover">
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold text-stone-900">برياني فاخر</h3>
+                                <span class="text-amber-600 font-bold">٢٨ ر.س</span>
+                            </div>
+                            <p class="text-sm text-stone-600">أرز بسمتي عطري مطهو على البخار مع قطع اللحم الطرية والتوابل الخاصة.</p>
+                        </div>
+                        <button onclick="orderItem('برياني فاخر')" class="w-full py-2.5 bg-stone-900 hover:bg-amber-600 text-white text-sm font-semibold rounded-lg transition cursor-pointer">
+                            اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col">
+                    <img src="./images/grill.jpg" 
+                         alt="برجر لحم مشوي" class="w-full h-48 object-cover">
+                    <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h3 class="text-lg font-bold text-stone-900">برجر مشوي</h3>
+                                <span class="text-amber-600 font-bold">٢٥ ر.س</span>
+                            </div>
+                            <p class="text-sm text-stone-600">شريحة لحم مشوية على اللهب مع الجبن الذائب والصلصة الخاصة.</p>
+                        </div>
+                        <button onclick="orderItem('برجر مشوي')" class="w-full py-2.5 bg-stone-900 hover:bg-amber-600 text-white text-sm font-semibold rounded-lg transition cursor-pointer">
+                            اطلب الآن
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Grid End -->
+
+        </div>
+    </section>
+
+
+    <!-- ================= REVIEWS SECTION ================= -->
+    <section id="reviews" class="w-full py-12 md:py-20 px-4 sm:px-8 bg-stone-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-amber-600 font-bold text-sm">آراء ضيوفنا</span>
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-stone-900 mt-1">ماذا يقول عملاؤنا</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200 space-y-3">
+                    <div class="text-amber-500 text-lg">★★★★★</div>
+                    <p class="text-sm text-stone-600">"طعم الكراهي والملاي بوتي رائع جداً. أفضل مكان للعشاء مع العائلة."</p>
+                    <p class="font-bold text-stone-900 text-sm">— أحمد رضا</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200 space-y-3">
+                    <div class="text-amber-500 text-lg">★★★★★</div>
+                    <p class="text-sm text-stone-600">"الخدمة سريعة جداً والصالة العائلية نظيفة وهادئة للغاية."</p>
+                    <p class="font-bold text-stone-900 text-sm">— عائشة صديقي</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-200 space-y-3">
+                    <div class="text-amber-500 text-lg">★★★★★</div>
+                    <p class="text-sm text-stone-600">"البرياني لذيذ جداً ونكهته أصلية. أنصح الجميع بتجربته!"</p>
+                    <p class="font-bold text-stone-900 text-sm">— عثمان طارق</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= BOOKING / FORMS SECTION ================= -->
+    <section id="contact" class="w-full py-12 md:py-20 px-4 sm:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="bg-stone-900 text-white rounded-2xl p-6 sm:p-10 lg:p-14 shadow-xl">
+                <div class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+                    
+                    <div class="w-full lg:w-1/2 space-y-4">
+                        <span class="text-amber-500 font-semibold text-sm">حجز الطاولات والتوصيل</span>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold">
+                            احجز طاولتك مسبقاً
+                        </h2>
+                        <p class="text-sm sm:text-base lg:text-lg max-w-2xl text-stone-300">
+                            أدخل اسمك ورقم هاتفك، وسيقوم فريقنا بتأكيد حجزك فوراً.
+                        </p>
+                        <div class="space-y-2 pt-2 text-sm text-stone-300">
+                            <p>📍 العنوان: الشارع الرئيسي، وسط المدينة</p>
+                            <p>🕒 أوقات العمل: يومياً من ١٢:٠٠ ظهراً – ١:٠٠ صباحاً</p>
+                            <p>📞 هاتف: 1234567 300 92+</p>
+                        </div>
+                    </div>
+
+                    <div class="w-full lg:w-1/2">
+                        <!-- forms input -->
+                        <form id="booking-form" class="space-y-4">
+                            <div>
+                                <input type="text" required placeholder="الاسم الكامل" class="w-full max-w-lg h-12 px-4 rounded-lg border border-stone-700 bg-stone-800 text-white placeholder-stone-400 focus:outline-none focus:border-amber-500">
+                            </div>
+                            <div>
+                                <input type="tel" required placeholder="رقم الجوال" class="w-full max-w-lg h-12 px-4 rounded-lg border border-stone-700 bg-stone-800 text-white placeholder-stone-400 focus:outline-none focus:border-amber-500 text-right">
+                            </div>
+                            <div>
+                                <input type="text" required placeholder="عدد الأشخاص والوقت (مثال: ٤ أشخاص، ٩ مساءً)" class="w-full max-w-lg h-12 px-4 rounded-lg border border-stone-700 bg-stone-800 text-white placeholder-stone-400 focus:outline-none focus:border-amber-500">
+                            </div>
+                            <button type="submit" class="w-full sm:w-auto px-8 py-3 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold transition cursor-pointer">
+                                إرسال الطلب
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-stone-950 text-stone-400 py-8 px-4 sm:px-8 text-center text-sm">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p class="text-white font-bold text-lg">مطعم رويال<span class="text-amber-500">سبايس</span></p>
+            <p>&copy; ٢٠٢٦ رويال سبايس. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        function orderItem(dishName) {
+            alert("تم اختيار (" + dishName + ")! يرجى إدخال رقم هاتفك في النموذج أدناه لتأكيد الطلب.");
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.getElementById('booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert("شكراً لك! تم استلام طلب الحجز بنجاح، وسيتواصل معك فريقنا قريباً.");
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
